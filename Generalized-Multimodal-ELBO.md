@@ -1,3 +1,4 @@
+・Generalized Multimodal ELBO (https://arxiv.org/abs/2105.02470)
 # Introduction
 マルチモーダルなデータセットの特性，相互作用を理解することで実世界の現象を正確に予測できる．
 効率的な学習手法として，完全教師あり手法ではなく，自己教師あり手法が必要．
