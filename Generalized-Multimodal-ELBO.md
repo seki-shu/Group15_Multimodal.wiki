@@ -18,10 +18,12 @@
   * 積．PoE．
   * 利点
   * 欠点
+    * 過剰に良い評価してしまう
 * MMVAE
   * 和．MoE．
   * 利点
   * 欠点
+    * 
 ![image](https://github.com/user-attachments/assets/e61b2de8-8f99-4776-97e6-8a92e4798f6f)
 ![image](https://github.com/user-attachments/assets/dc849441-8abd-4b25-a2bf-0d734b41a876)
 
