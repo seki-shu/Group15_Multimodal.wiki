@@ -48,7 +48,7 @@ https://arxiv.org/pdf/2207.02127
 ## Multimodal deep generative models
 - 深層生成モデルとVAE
 - マルチモーダル生成モデルとしてのVAEの利点
-- マルチモーダル深層生成モデルの分類 ![alt text](image-5.png)
+- マルチモーダル深層生成モデルの分類 ![image](https://github.com/user-attachments/assets/fa6f28cc-ef7d-4b07-aeae-6a108cbdd16a)
   - Coordinated model
     - 一種類のモダリティから事後分布を推論近似するモデル手法
       - 各モダリティからの推論結果を同じにすることを目的
